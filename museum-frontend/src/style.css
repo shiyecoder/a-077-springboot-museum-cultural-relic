@@ -1,0 +1,228 @@
+:root {
+  /* 专业博物馆主题配色 - 深蓝、灰色、金色系 */
+  --museum-primary: #1a3a5f;
+  --museum-primary-light: #2c4a6f;
+  --museum-primary-dark: #0f2538;
+  --museum-secondary: #34495e;
+  --museum-secondary-light: #4a5568;
+  --museum-accent: #d4af37;
+  --museum-accent-dark: #b8860b;
+  --museum-bg: #f8f9fa;
+  --museum-bg-light: #ffffff;
+  --museum-bg-dark: #e9ecef;
+  --museum-card-bg: #ffffff;
+  --museum-border: #e5e7eb;
+  --museum-border-light: #f3f4f6;
+  --museum-text-primary: #1a3a5f;
+  --museum-text-secondary: #4a5568;
+  --museum-text-light: #6b7280;
+  --museum-shadow-sm: 0 1px 3px rgba(26, 58, 95, 0.08);
+  --museum-shadow-md: 0 4px 12px rgba(26, 58, 95, 0.12);
+  --museum-shadow-lg: 0 8px 24px rgba(26, 58, 95, 0.16);
+  --museum-shadow-xl: 0 16px 48px rgba(26, 58, 95, 0.2);
+  --museum-border-radius-sm: 6px;
+  --museum-border-radius-md: 10px;
+  --museum-border-radius-lg: 16px;
+  --museum-border-radius-xl: 24px;
+
+  /* Element Plus theme overrides */
+  --el-color-primary: var(--museum-primary);
+  --el-color-primary-light-3: #2c4a6f;
+  --el-color-primary-light-5: #3d5a7f;
+  --el-color-primary-light-7: #4e6a8f;
+  --el-color-primary-light-8: #5a7a9f;
+  --el-color-primary-light-9: #6b8aaf;
+  --el-color-primary-dark-2: #0f2538;
+  --el-color-success: #10b981;
+  --el-color-warning: #f59e0b;
+  --el-color-danger: #ef4444;
+  --el-color-info: #6b7280;
+  --el-border-radius-base: var(--museum-border-radius-md);
+  --el-border-radius-small: var(--museum-border-radius-sm);
+  --el-border-radius-round: 999px;
+  --el-box-shadow: var(--museum-shadow-md);
+  --el-box-shadow-light: var(--museum-shadow-sm);
+  --el-box-shadow-lighter: var(--museum-shadow-sm);
+  --el-box-shadow-dark: var(--museum-shadow-lg);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Global layout helpers */
+.el-container {
+  background-color: transparent;
+}
+
+.el-main {
+  padding: 24px;
+}
+
+/* 专业卡片样式 */
+.el-card {
+  border-radius: var(--museum-border-radius-lg) !important;
+  border: 1px solid var(--museum-border) !important;
+  background: var(--museum-card-bg) !important;
+  box-shadow: var(--museum-shadow-md) !important;
+  transition: all 0.3s ease;
+}
+
+.el-card:hover {
+  box-shadow: var(--museum-shadow-lg) !important;
+  transform: translateY(-2px);
+}
+
+/* 按钮样式 */
+.el-button--primary {
+  background-color: var(--museum-primary) !important;
+  border-color: var(--museum-primary) !important;
+  border-radius: var(--museum-border-radius-md);
+  padding: 10px 24px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.el-button--primary:hover {
+  background-color: var(--museum-primary-light) !important;
+  border-color: var(--museum-primary-light) !important;
+  transform: translateY(-1px);
+  box-shadow: var(--museum-shadow-md);
+}
+
+.el-button--primary.is-plain {
+  background-color: rgba(26, 58, 95, 0.08) !important;
+  border-color: rgba(26, 58, 95, 0.2) !important;
+  color: var(--museum-primary) !important;
+}
+
+.el-button--primary.is-plain:hover {
+  background-color: rgba(26, 58, 95, 0.12) !important;
+  border-color: rgba(26, 58, 95, 0.3) !important;
+}
+
+/* 表格样式 */
+.el-table {
+  background-color: transparent;
+  border-radius: var(--museum-border-radius-md);
+  overflow: hidden;
+}
+
+.el-table th.el-table__cell {
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%) !important;
+  color: var(--museum-text-primary) !important;
+  font-weight: 600;
+  border-bottom: 2px solid var(--museum-border);
+}
+
+.el-table td.el-table__cell {
+  background-color: var(--museum-bg-light) !important;
+  border-bottom: 1px solid var(--museum-border-light);
+}
+
+.el-table tr:hover > td.el-table__cell {
+  background-color: rgba(26, 58, 95, 0.04) !important;
+}
+
+/* 表单样式 */
+.el-form-item__label {
+  color: var(--museum-text-primary) !important;
+  font-weight: 500;
+}
+
+.el-input__wrapper {
+  border-radius: var(--museum-border-radius-sm);
+  box-shadow: 0 0 0 1px var(--museum-border) inset;
+  transition: all 0.3s ease;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--museum-primary-light) inset;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 2px var(--museum-primary) inset;
+}
+
+/* 标签样式 */
+.el-tag {
+  border-radius: var(--museum-border-radius-sm);
+  font-weight: 500;
+}
+
+/* 菜单样式 */
+.el-menu {
+  border: none;
+}
+
+.el-menu-item {
+  border-radius: var(--museum-border-radius-sm);
+  transition: all 0.3s ease;
+}
+
+.el-menu-item:hover {
+  background-color: rgba(26, 58, 95, 0.08) !important;
+}
+
+.el-menu-item.is-active {
+  background-color: rgba(26, 58, 95, 0.12) !important;
+  color: var(--museum-primary) !important;
+  font-weight: 600;
+}
+
+/* 分页样式 */
+.el-pagination {
+  --el-pagination-button-color: var(--museum-text-secondary);
+  --el-pagination-hover-color: var(--museum-primary);
+}
+
+.el-pagination button.is-active {
+  background-color: var(--museum-primary) !important;
+  color: #ffffff !important;
+}
+
+/* 对话框样式 */
+.el-dialog {
+  border-radius: var(--museum-border-radius-lg);
+  box-shadow: var(--museum-shadow-xl);
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid var(--museum-border);
+  padding: 20px 24px;
+}
+
+.el-dialog__title {
+  color: var(--museum-text-primary);
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* 描述列表样式 */
+.el-descriptions__label {
+  color: var(--museum-text-secondary) !important;
+  font-weight: 500;
+}
+
+.el-descriptions__content {
+  color: var(--museum-text-primary) !important;
+}
+
+/* 轮播图样式 */
+.el-carousel__indicators {
+  bottom: 20px;
+}
+
+.el-carousel__button {
+  background-color: rgba(255, 255, 255, 0.5);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.el-carousel__indicator.is-active .el-carousel__button {
+  background-color: var(--museum-accent);
+}
+
+
+
